@@ -6,7 +6,7 @@
 
 Eight complete, editable roles made for indie authors. Each role has named recurring routines, a sample output, a run log, correction rules, and setup guides for Codex, Claude, Dots, Grok Bots, and Muse. The free kits are MIT licensed and remain usable without Lab Premium. Your agent account and usage are separate.
 
-**New here?** [Choose a role, build your install prompt, and follow the app-specific steps](https://books-and-biz.github.io/author-agents/#install). The page walks through Codex, Claude, Dots, Grok Bots, Muse, and manual use. The public source and ZIP below contain every free routine. [Join the free Lab classroom](https://www.skool.com/indie-author-plugin-lab/classroom/5b917301) for the same ZIP and a short setup walkthrough.
+**New here?** [Choose a role, build your install prompt, and follow the app-specific steps](https://books-and-biz.github.io/author-agents/#install). The page walks through Codex, Claude, Dots, Grok Bots, Muse, and manual use. The public source and ZIP below contain every free routine. [Open Author Agents — Start Here in Heartbeat](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59) for the same ZIP and step-by-step lessons.
 
 ## Choose one job
 
@@ -25,16 +25,16 @@ Start with [Author Weekly Desk](roles/author-weekly-desk/INSTALL.md) if you are 
 
 ## Install in two steps
 
-1. [Download the repository ZIP](https://github.com/Books-and-Biz/author-agents/archive/refs/heads/main.zip), extract it, and pick **one** folder under `roles/`. You can also download the same ZIP from the free Lab classroom.
+1. [Download the repository ZIP](https://github.com/Books-and-Biz/author-agents/archive/refs/heads/main.zip), extract it, and pick **one** folder under `roles/`. You can also download the same ZIP from the free [Heartbeat Author Agents course](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59).
 2. Open that role's `INSTALL-PROMPT.md`, replace the kit and author-data paths, and paste it into your agent. Review the first manual output before adding any recurring tasks from `SCHEDULE.md`.
 
 The kit does not create a schedule by being downloaded. Keep author data outside the kit so an update does not overwrite it. Each role's `adapters/` folder explains setup on your chosen agent app. Start with one routine and verify its first scheduled result.
 
 ## Free and Premium
 
-**Free:** all eight roles above, their full routines and source, the ZIP, and free Lab setup lessons. [Join the free community](https://www.skool.com/indie-author-plugin-lab/) for agent setup questions, first-run help, and other authors using the kits. Edit or fork the free kits under the MIT license.
+**Free:** all eight roles above, their full routines and source, the ZIP, and free setup lessons. [Open the Author Agents course in AIWEAF on Heartbeat](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59) for the lessons. [Ask for help in the Lab's systems and agents room](https://app.heartbeat.chat/aiweaf/t/systems-and-agents). Edit or fork the free kits under the MIT license.
 
-**Lab Premium / Operator:** the member library contains Author Admin Coordinator and Reader Marketing Coordinator, plus their complete Author Admin Essentials and Author Marketing Essentials foundations. Those foundations include 28 focused admin and marketing skills and guided setup for Claude Desktop or Codex desktop. The coordinators track work, use a matching specialist or prepare a handoff, check the result, and bring back decisions and approvals. Native delegation to another chat depends on the app. Premium also includes Story Room Studio, an interactive book-creation plugin with genre-specific planning, scene simulation, drafting, continuity checks, audit, and export, and [AuthorBrainHQ](https://app.authorbrainhq.com/), the author-business app for books, plans, tasks, results, and decisions, under the Lab membership terms. The Premium kits are self-installed and are not in this repository. New members can choose the introductory $397/year Premium offer. [Build your Premium install prompt](https://books-and-biz.github.io/author-agents/#premium-prompt) or [view the Lab](https://www.skool.com/indie-author-plugin-lab/). Check the live Skool checkout for renewal terms before paying.
+**Lab Premium / Operator:** the member library contains Author Admin Coordinator and Reader Marketing Coordinator, plus their complete Author Admin Essentials and Author Marketing Essentials foundations. Those foundations include 28 focused admin and marketing skills and guided setup for Claude Desktop or Codex desktop. The coordinators track work, use a matching specialist or prepare a handoff, check the result, and bring back decisions and approvals. Native delegation to another chat depends on the app. Premium also includes Story Room Studio, an interactive book-creation plugin with genre-specific planning, scene simulation, drafting, continuity checks, audit, and export, and [AuthorBrainHQ](https://app.authorbrainhq.com/), the author-business app for books, plans, tasks, results, and decisions, under the Lab membership terms. The Premium kits are self-installed and are not in this repository. New members can choose the introductory $397/year Premium offer. [Build your Premium install prompt](https://books-and-biz.github.io/author-agents/#premium-prompt) or [join AIWEAF](https://app.heartbeat.chat/aiweaf/invitation?code=CG8J5F). Check the current plan and renewal terms before joining.
 
 ## Corrections and privacy
 
