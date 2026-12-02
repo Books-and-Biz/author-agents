@@ -6,7 +6,7 @@
 
 Eight complete, editable roles made for indie authors. Each role has named recurring routines, a sample output, a run log, correction rules, and setup guides for Codex, Claude, Dots, Grok Bots, and Muse. The free kits are MIT licensed and remain usable without Lab Premium. Your agent account and usage are separate.
 
-**New here?** [Choose a role, build your install prompt, and follow the app-specific steps](https://books-and-biz.github.io/author-agents/#install). The page walks through Codex, Claude, Dots, Grok Bots, Muse, and manual use. The public source and ZIP below contain every free routine. [Open Author Agents — Start Here in Heartbeat](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59) for the same ZIP and step-by-step lessons.
+**New here?** [Choose a role, build your install prompt, and follow the app-specific steps](https://books-and-biz.github.io/author-agents/#install). The page walks through Codex, Claude, Dots, Grok Bots, Muse, and manual use. The public source and ZIP below contain every free routine. [Open Author Agents — Start Here in Heartbeat](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59) for beginner-friendly, click-by-click GitHub download and setup lessons.
 
 ## Choose one job
 
@@ -25,7 +25,7 @@ Start with [Author Weekly Desk](roles/author-weekly-desk/INSTALL.md) if you are 
 
 ## Install in two steps
 
-1. [Download the repository ZIP](https://github.com/Books-and-Biz/author-agents/archive/refs/heads/main.zip), extract it, and pick **one** folder under `roles/`. You can also download the same ZIP from the free [Heartbeat Author Agents course](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59).
+1. [Download the repository ZIP](https://github.com/Books-and-Biz/author-agents/archive/refs/heads/main.zip), extract it, and pick **one** folder under `roles/`. No GitHub account or coding skills are needed. The free [Heartbeat Author Agents course](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59) shows each click for getting the kits from GitHub.
 2. Open that role's `INSTALL-PROMPT.md`, replace the kit and author-data paths, and paste it into your agent. Review the first manual output before adding any recurring tasks from `SCHEDULE.md`.
 
 The kit does not create a schedule by being downloaded. Keep author data outside the kit so an update does not overwrite it. Each role's `adapters/` folder explains setup on your chosen agent app. Start with one routine and verify its first scheduled result.
