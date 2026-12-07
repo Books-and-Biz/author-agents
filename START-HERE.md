@@ -17,7 +17,8 @@ If your AI app says it cannot read or write the ZIP or folders, ask it how to op
 - `.md` files are instructions and notes for the AI app. Most members do **not** need to edit them.
 - The input `.csv` file is a simple table for **your** facts. The AI app can help fill it from your answers.
 - `Run Log.csv` and files named `Checks.csv` or `Site Checks.csv` record **results**. They are not where you enter book links.
-- Keep your own filled files in a separate author-information folder so a future kit download does not overwrite them.
+- A **data folder** is an ordinary folder on your computer for **your** book details and the agent's saved results. For example, create `Documents/Author Agent Info`. Your AI app can help you make it.
+- Keep that data folder separate from the downloaded kit so a future kit download does not overwrite your information.
 
 | Agent | Put your information in | First thing to give it | Video |
 | --- | --- | --- | --- |
