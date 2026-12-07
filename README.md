@@ -6,7 +6,7 @@
 
 Eight complete, editable roles made for indie authors. Each role has named recurring routines, a sample output, a run log, correction rules, and setup guides for Codex, Claude, Dots, Grok Bots, and Muse. The free kits are MIT licensed and remain usable without Lab Premium. Your agent account and usage are separate.
 
-**New here?** [Choose a role, build your install prompt, and follow the app-specific steps](https://books-and-biz.github.io/author-agents/#install). The page walks through Codex, Claude, Dots, Grok Bots, Muse, and manual use. The public source and ZIP below contain every free routine. [Open Author Agents — Start Here in Heartbeat](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59) for beginner-friendly, click-by-click GitHub download and setup lessons.
+**New here?** [Read the five-step beginner guide](START-HERE.md), then [choose one agent and copy its first-run prompt](https://books-and-biz.github.io/author-agents/#install). You can ask a file-capable AI app to fill the input file with you. The [free Heartbeat classroom](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59) has all eight video walkthroughs and setup lessons.
 
 ## Choose one job
 
@@ -23,12 +23,13 @@ Eight complete, editable roles made for indie authors. Each role has named recur
 
 Start with [Author Weekly Desk](roles/author-weekly-desk/INSTALL.md) if you are unsure. It turns your tasks and deadlines into a Monday top-three brief and reviews progress Friday. For public book links, start with [Book Page Watch](roles/book-page-watch/INSTALL.md).
 
-## Install in two steps
+## Try one agent
 
-1. [Download the repository ZIP](https://github.com/Books-and-Biz/author-agents/archive/refs/heads/main.zip), extract it, and pick **one** folder under `roles/`. No GitHub account or coding skills are needed. The free [Heartbeat Author Agents course](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59) shows each click for getting the kits from GitHub.
-2. Open that role's `INSTALL-PROMPT.md`, replace the kit and author-data paths, and paste it into your agent. Review the first manual output before adding any recurring tasks from `SCHEDULE.md`.
+1. [Download the repository ZIP](https://github.com/Books-and-Biz/author-agents/archive/refs/heads/main.zip). No GitHub account or coding skills are needed.
+2. Pick **one** agent and [copy its first-run prompt](https://books-and-biz.github.io/author-agents/#install). In Codex desktop or Claude Cowork, attach the ZIP or open the extracted folder, then paste the prompt. The agent should ask for your first input, help fill the correct template, run once, and show the saved result.
+3. Review that result. Running it on a schedule is optional.
 
-The kit does not create a schedule by being downloaded. Keep author data outside the kit so an update does not overwrite it. Each role's `adapters/` folder explains setup on your chosen agent app. Start with one routine and verify its first scheduled result.
+The kit does not create a schedule by being downloaded. Keep your own author information outside the kit so an update does not overwrite it. Each role's `adapters/` folder has app-specific details if you need them. [START-HERE.md](START-HERE.md) explains what the `.md` and `.csv` files mean, including exactly where Book Page Watch links go.
 
 ## Free and Premium
 
