@@ -46,4 +46,4 @@ Replace that example with your own public book pages when you are ready. The age
 
 ## Need a person to help?
 
-Open the [free Author Agents classroom](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59). Each agent lesson has the walkthrough at the top and a first-run prompt. You can ask for help in [Systems and Agents](https://app.heartbeat.chat/aiweaf/t/systems-and-agents); say which agent and step you reached. Do not post passwords or private reader information.
+[Join AIWEAF free on Heartbeat](https://app.heartbeat.chat/aiweaf/invitation?code=CG8J5F) if you are new. Then open the [free Author Agents course](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59). Each agent lesson has the walkthrough at the top and a first-run prompt. You can ask for help in [Systems and Agents](https://app.heartbeat.chat/aiweaf/t/systems-and-agents); say which agent and step you reached. Do not post passwords or private reader information.
