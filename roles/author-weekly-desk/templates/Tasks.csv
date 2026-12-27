@@ -1,1 +1,1 @@
-id,pen_name,book,task,due_date,status,owner,source,completion_evidence
+id,pen_name,book,task,due_date,status,owner,source,completion_evidence,est_minutes,actual_minutes,who_could_do_it

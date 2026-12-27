@@ -6,3 +6,4 @@
 - Two pen names remain in separate data folders.
 - A scheduled run reaches the same data as the manual run.
 - No public, financial, or account-changing action occurs during a routine.
+- A closeout names what was finished and asks about celebrating before it lists more work.
