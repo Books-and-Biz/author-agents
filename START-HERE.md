@@ -46,6 +46,8 @@ If your AI app says it cannot read or write the ZIP or folders, ask it how to op
 | I never notice what I got done | Author Weekly Desk | `friday-review` |
 | I rush past release day to the next book | Launch Deadline Desk | `launch-closeout` |
 
+**In Lab Premium:** if you forget to reply, ship orders, or promote your own books, freeze when you have to talk about your book, or start too many projects, the Follow-Up, Book Promo, Author Event, and Project Focus Desks cover those. [See what Premium includes](https://books-and-biz.github.io/author-agents/#premium).
+
 **Already using an older kit?** Keep your data folder. Download the new kit and ask your AI app to add any missing template files or columns without changing your rows.
 
 ## Book Page Watch: where do Amazon and B&N links go?

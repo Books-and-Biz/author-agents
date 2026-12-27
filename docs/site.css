@@ -134,6 +134,8 @@ h3 { font-size: 1.25rem; font-weight: 900; letter-spacing: -.025em; }
 .premiumnext-intro { max-width: 850px; margin: 0 0 20px; color: var(--ink); }
 .premiumnextgrid, .editingchoices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .premiumnextgrid article { padding: 22px; background: var(--cream); border: 2px solid var(--line); }
+.premiumnext .premiumdesks-title { margin: 40px 0 10px; font-family: var(--display); font-size: 1.9rem; line-height: 1.1; }
+.premiumdesks { margin-bottom: 26px; }
 .premiumnextgrid h4 { margin: 12px 0 8px; color: var(--ink); font-family: var(--display); font-size: 1.42rem; line-height: 1.1; }
 .premiumnextgrid p, .editingchoices p { margin: 0; color: var(--ink); font-size: .92rem; }
 .editingchoices { margin-top: 16px; }

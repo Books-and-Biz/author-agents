@@ -39,7 +39,20 @@ The kit does not create a schedule by being downloaded. Keep your own author inf
 
 **Free:** all eight roles above, their full routines and source, the ZIP, and free setup lessons. [Open the Author Agents course in AIWEAF on Heartbeat](https://app.heartbeat.chat/aiweaf/courses/c/8546726f-23a6-46a5-9e4c-ca7d274b1c59) for the lessons. [Ask for help in the Lab's systems and agents room](https://app.heartbeat.chat/aiweaf/t/systems-and-agents). Edit or fork the free kits under the MIT license.
 
-**Lab Premium / Operator:** the member library contains Author Admin Coordinator and Reader Marketing Coordinator, plus their complete Author Admin Essentials and Author Marketing Essentials foundations. Those foundations include 28 focused admin and marketing skills and guided setup for Claude Desktop or Codex desktop. The coordinators track work, use a matching specialist or prepare a handoff, check the result, and bring back decisions and approvals. Native delegation to another chat depends on the app. Premium also includes Story Room Studio, an interactive book-creation plugin with genre-specific planning, scene simulation, drafting, continuity checks, audit, and export, and [AuthorBrainHQ](https://app.authorbrainhq.com/), the author-business app for books, plans, tasks, results, and decisions, under the Lab membership terms. The Premium kits are self-installed and are not in this repository. New members can choose the introductory $397/year Premium offer. [Build your Premium install prompt](https://books-and-biz.github.io/author-agents/#premium-prompt) or [join AIWEAF](https://app.heartbeat.chat/aiweaf/invitation?code=CG8J5F). Existing Premium members can open the [Operator Kits course on Heartbeat](https://app.heartbeat.chat/aiweaf/courses/c/c28d7da0-c33b-4bd6-ae22-c3470ae2a070). Check the current plan and renewal terms before joining.
+**Lab Premium / Operator:** the member library contains Author Admin Coordinator and Reader Marketing Coordinator, plus their complete Author Admin Essentials and Author Marketing Essentials foundations. Those foundations include 28 focused admin and marketing skills and guided setup for Claude Desktop or Codex desktop. The coordinators track work, use a matching specialist or prepare a handoff, check the result, and bring back decisions and approvals. Native delegation to another chat depends on the app. Premium also includes Story Room Studio, an interactive book-creation plugin with genre-specific planning, scene simulation, drafting, continuity checks, audit, and export, and [AuthorBrainHQ](https://app.authorbrainhq.com/), the author-business app for books, plans, tasks, results, and decisions, under the Lab membership terms. The Premium kits are self-installed and are not in this repository.
+
+**Four single-job Premium agents** work alongside the eight free ones:
+
+| Premium agent | What it does |
+| --- | --- |
+| Follow-Up Desk | Keep replies, promises, and book orders visible until you confirm they were sent or shipped. |
+| Book Promo Desk | Prepare only as many posts for your own books as you can keep up, and show how long you have really been promoting. |
+| Author Event Desk | Get words ready to say out loud, a short photo list, and the follow-up after an event. |
+| Project Focus Desk | Save new ideas, limit open projects, and decide when something is good enough to finish. |
+
+The **Author Business Overseer** can watch all twelve single-job agents you turn on, eight free and four Premium, and tell you in one digest what was missed or got stuck.
+
+New members can choose the introductory $397/year Premium offer. [Build your Premium install prompt](https://books-and-biz.github.io/author-agents/#premium-prompt) or [join AIWEAF](https://app.heartbeat.chat/aiweaf/invitation?code=CG8J5F). Existing Premium members can open the [Operator Kits course on Heartbeat](https://app.heartbeat.chat/aiweaf/courses/c/c28d7da0-c33b-4bd6-ae22-c3470ae2a070). Check the current plan and renewal terms before joining.
 
 ## Corrections and privacy
 
