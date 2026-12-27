@@ -31,6 +31,23 @@ If your AI app says it cannot read or write the ZIP or folders, ask it how to op
 | Backlist Opportunity Desk | `Catalog.csv` | One older book and its public link | [Watch](https://youtu.be/lOjmIq5fVD8) |
 | Author Site Path Watch | `Site Paths.csv` | One public site page and where its button should lead | [Watch](https://youtu.be/omC1ixW-Tlc) |
 
+## Pick by the thing you keep forgetting
+
+| If this sounds like you | Start with | Ask it to run |
+| --- | --- | --- |
+| The newsletter never goes out | Newsletter Idea Desk | `weekly-idea-list`, then `issue-draft` |
+| My website is out of date | Author Site Path Watch | `site-refresh` |
+| I never ask for reviews | Review Signal Desk | `review-ask` |
+| Everything takes longer than I think | Author Weekly Desk | `monday-plan`. It compares your estimates with your real times once three finished tasks have both |
+| I make the list, then do not do the list | Author Weekly Desk | `daily-one-thing` |
+| I do everything myself | Author Weekly Desk | `monday-plan`, and read Hand Off or Drop |
+| I forget this is a business | Author Weekly Desk | `monthly-business-check` |
+| I work too late, or through my days off | Author Weekly Desk | `monday-plan`, with your stop time and days off in `Author Profile.md` |
+| I never notice what I got done | Author Weekly Desk | `friday-review` |
+| I rush past release day to the next book | Launch Deadline Desk | `launch-closeout` |
+
+**Already using an older kit?** Keep your data folder. Download the new kit and ask your AI app to add any missing template files or columns without changing your rows.
+
 ## Book Page Watch: where do Amazon and B&N links go?
 
 Put them in **`Pages.csv`**. Find it under `roles/book-page-watch/templates/`, or ask your AI app to copy that template into your own author-information folder and fill it with you. Use **one row per public page**: an Amazon listing is one row, a Barnes & Noble listing is another. The column `canonical_url` means the page link. `expected_title`, `expected_pen_name`, `expected_format`, and `region` describe what you expect to see. `active` is `true` for a page you want checked.

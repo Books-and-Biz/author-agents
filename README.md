@@ -14,16 +14,18 @@ Eight complete, editable roles made for indie authors. Each role has named recur
 
 | Free role | What it does | Routines |
 | --- | --- | --- |
-| <img src="assets/roles/author-weekly-desk.png" width="64" height="64" alt=""><br>[Author Weekly Desk](roles/author-weekly-desk/INSTALL.md) | Plan the author's week from confirmed books, deadlines, capacity, and tasks; close the loop on Friday. | 2 |
+| <img src="assets/roles/author-weekly-desk.png" width="64" height="64" alt=""><br>[Author Weekly Desk](roles/author-weekly-desk/INSTALL.md) | Plan the week around your real hours, show one next step a day, learn how long your tasks take, close Friday with wins, and check the business side monthly. | 4 |
 | <img src="assets/roles/book-page-watch.png" width="64" height="64" alt=""><br>[Book Page Watch](roles/book-page-watch/INSTALL.md) | Check author-supplied public retailer and reader-path URLs for breakage and visible fact changes. | 2 |
-| <img src="assets/roles/launch-deadline-desk.png" width="64" height="64" alt=""><br>[Launch Deadline Desk](roles/launch-deadline-desk/INSTALL.md) | Keep one book launch's confirmed dates, dependencies, and missing decisions visible. | 3 |
+| <img src="assets/roles/launch-deadline-desk.png" width="64" height="64" alt=""><br>[Launch Deadline Desk](roles/launch-deadline-desk/INSTALL.md) | Keep one book launch's confirmed dates, dependencies, and missing decisions visible, and celebrate the release before the next book starts. | 3 |
 | <img src="assets/roles/reader-question-desk.png" width="64" height="64" alt=""><br>[Reader Question Desk](roles/reader-question-desk/INSTALL.md) | Turn author-supplied, anonymized reader questions into a useful FAQ and unsent answer drafts. | 2 |
-| <img src="assets/roles/review-signal-desk.png" width="64" height="64" alt=""><br>[Review Signal Desk](roles/review-signal-desk/INSTALL.md) | Summarize recurring themes in reviews the author supplies without treating reviews as orders to rewrite a book. | 2 |
-| <img src="assets/roles/newsletter-idea-desk.png" width="64" height="64" alt=""><br>[Newsletter Idea Desk](roles/newsletter-idea-desk/INSTALL.md) | Keep a small list of reader newsletter ideas from confirmed author news and evergreen book material. | 2 |
+| <img src="assets/roles/review-signal-desk.png" width="64" height="64" alt=""><br>[Review Signal Desk](roles/review-signal-desk/INSTALL.md) | Summarize recurring themes in reviews the author supplies, and keep honest review requests ready to paste. | 3 |
+| <img src="assets/roles/newsletter-idea-desk.png" width="64" height="64" alt=""><br>[Newsletter Idea Desk](roles/newsletter-idea-desk/INSTALL.md) | Show how long since your last newsletter, keep a small list of ideas, and write one complete unsent issue. | 3 |
 | <img src="assets/roles/backlist-opportunity-desk.png" width="64" height="64" alt=""><br>[Backlist Opportunity Desk](roles/backlist-opportunity-desk/INSTALL.md) | Spot modest, evidence-backed opportunities to refresh older books from the author's own catalog and supplied results. | 2 |
-| <img src="assets/roles/author-site-path-watch.png" width="64" height="64" alt=""><br>[Author Site Path Watch](roles/author-site-path-watch/INSTALL.md) | Check the author's public website paths from book page to signup or purchase destination. | 2 |
+| <img src="assets/roles/author-site-path-watch.png" width="64" height="64" alt=""><br>[Author Site Path Watch](roles/author-site-path-watch/INSTALL.md) | Check the author's public website paths, and list what is out of date with new words ready to paste. | 3 |
 
 Start with [Author Weekly Desk](roles/author-weekly-desk/INSTALL.md) if you are unsure. It turns your tasks and deadlines into a Monday top-three brief and reviews progress Friday. For public book links, start with [Book Page Watch](roles/book-page-watch/INSTALL.md).
+
+Not sure which job is yours? [Pick by the thing you keep forgetting](START-HERE.md#pick-by-the-thing-you-keep-forgetting).
 
 ## Try one agent
 
